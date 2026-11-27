@@ -378,3 +378,49 @@ footer a {
     }
 
 }
+
+/* Mission page additional styling */
+
+.page-header p {
+    margin-top: 12px;
+    max-width: 750px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.mission-image {
+    display: block;
+    width: 80%;
+    max-width: 800px;
+    height: auto;
+    margin: 25px auto;
+    border-radius: 12px;
+    border: 2px solid #ffd700;
+}
+
+.content h2 {
+    color: #ffd700;
+    margin-bottom: 18px;
+}
+
+.content p {
+    margin-bottom: 15px;
+}
+
+.phase h3 {
+    margin-bottom: 12px;
+}
+
+.phase p {
+    line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+    .mission-image {
+        width: 100%;
+    }
+
+    .content {
+        padding: 35px 20px;
+    }
+}
