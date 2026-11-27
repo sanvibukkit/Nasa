@@ -1,513 +1,247 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Crew & Technology | Astra Nova</title>
+
+    <title>ASTRA NOVA | Crew</title>
+
     <link rel="stylesheet" href="style.css">
+
+    <style>
+        .crew-page {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 30px 20px;
+        }
+
+        .crew-intro {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .crew-intro h1 {
+            color: #d6ad55;
+            font-size: 2.5rem;
+        }
+
+        .crew-intro p {
+            color: #ffffff;
+            max-width: 700px;
+            margin: 15px auto;
+            line-height: 1.7;
+        }
+
+        .crew-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 25px;
+        }
+
+        .crew-card {
+            background: #101d35;
+            border: 1px solid #d6ad55;
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            color: white;
+        }
+
+        .crew-card img {
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 3px solid #d6ad55;
+            margin-bottom: 15px;
+        }
+
+        .crew-card h2 {
+            color: #d6ad55;
+            margin-bottom: 8px;
+        }
+
+        .crew-card h3 {
+            color: #ffffff;
+            font-size: 1rem;
+            margin-bottom: 15px;
+        }
+
+        .crew-card p {
+            line-height: 1.6;
+            font-size: 0.95rem;
+        }
+
+        .training-section {
+            margin-top: 50px;
+            padding: 25px;
+            background: #101d35;
+            border-radius: 15px;
+            border: 1px solid #d6ad55;
+            color: white;
+        }
+
+        .training-section h2 {
+            color: #d6ad55;
+        }
+
+        .training-section li {
+            margin: 12px 0;
+            line-height: 1.5;
+        }
+
+        .crew-footer {
+            text-align: center;
+            padding: 25px;
+            color: #ffffff;
+        }
+
+        .crew-footer a {
+            color: #d6ad55;
+        }
+
+        @media (max-width: 600px) {
+            .crew-intro h1 {
+                font-size: 2rem;
+            }
+
+            .crew-card img {
+                width: 150px;
+                height: 150px;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
+    <!-- NAVIGATION -->
     <header>
-        <div class="logo">ASTRA NOVA</div>
-
         <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="mission.html">Mission</a></li>
-                <li><a href="crew.html">Crew & Technology</a></li>
-                <li><a href="europa.html">Discover Europa</a></li>
-                <li><a href="technology.html">Technology</a></li>
-                <li><a href="reference.html">Reference</a></li>
-            </ul>
+            <a href="index.html">Home</a>
+            <a href="mission.html">Mission</a>
+            <a href="crew.html">Crew</a>
+            <a href="europa.html">Europa</a>
+            <a href="technology.html">Technology</a>
+            <a href="reference.html">References</a>
         </nav>
     </header>
 
-    <!-- PAGE INTRODUCTION -->
+    <!-- CREW PAGE -->
+    <main class="crew-page">
 
-    <section class="page-header">
-        <h1>Meet the ASTRA NOVA Crew</h1>
-
-        <p>
-            Four specialists. One extraordinary mission.
-            Meet the fictional explorers responsible for
-            investigating Jupiter's mysterious moon Europa.
-        </p>
-    </section>
-
-    <!-- CREW INTRODUCTION -->
-
-    <section class="content">
-
-        <h2>The People Behind the Mission</h2>
-
-        <p>
-            A journey to Europa would require a highly trained
-            team with different scientific and engineering
-            specialties. Each member of the fictional ASTRA NOVA
-            crew has an important responsibility in keeping
-            the expedition safe and achieving its research goals.
-        </p>
-
-    </section>
-
-    <!-- CREW MEMBERS -->
-
-    <section class="crew-grid">
-
-        <div class="crew-card">
-
-            <img
-                src="https://images-assets.nasa.gov/image/PIA12235/PIA12235~orig.jpg"
-                alt="Astronaut working in space"
-                class="crew-image"
-            >
-
-            <h2>Commander Alex Morgan</h2>
-
-            <p class="crew-role">Mission Commander</p>
+        <section class="crew-intro">
+            <h1>Meet the ASTRA NOVA Crew</h1>
 
             <p>
-                Alex leads the ASTRA NOVA expedition and
-                coordinates the crew's daily activities.
-                The commander oversees mission operations,
-                makes important decisions, and ensures
-                that safety procedures are followed.
+                Traveling to Europa takes teamwork, courage, and knowledge.
+                Meet the four fictional astronauts selected for the ASTRA NOVA
+                mission to explore Jupiter's moon Europa.
             </p>
+        </section>
+
+        <!-- CREW MEMBERS -->
+        <section class="crew-grid">
+
+            <article class="crew-card">
+                <img
+                    src="images/crew-alex-morgan.png"
+                    alt="Portrait of fictional astronaut Alex Morgan"
+                >
+
+                <h2>Alex Morgan</h2>
+                <h3>Mission Commander</h3>
+
+                <p>
+                    Alex leads the crew and makes important mission decisions.
+                    Alex helps keep the team organized and focused on its goals.
+                </p>
+            </article>
+
+            <article class="crew-card">
+                <img
+                    src="images/crew-maya-chen.png"
+                    alt="Portrait of fictional astronaut Maya Chen"
+                >
+
+                <h2>Maya Chen</h2>
+                <h3>Astrobiologist</h3>
+
+                <p>
+                    Maya studies the possibility of life beyond Earth.
+                    She examines Europa's ice and ocean environment to learn
+                    whether it could support simple forms of life.
+                </p>
+            </article>
+
+            <article class="crew-card">
+                <img
+                    src="images/crew-ethan-brooks.png"
+                    alt="Portrait of fictional astronaut Ethan Brooks"
+                >
+
+                <h2>Ethan Brooks</h2>
+                <h3>Geologist and Research Scientist</h3>
+
+                <p>
+                    Ethan studies the surface of Europa.
+                    He helps the crew understand its icy landscape and
+                    collects scientific information about the moon.
+                </p>
+            </article>
+
+            <article class="crew-card">
+                <img
+                    src="images/crew-jordan-rivera.png"
+                    alt="Portrait of fictional astronaut Jordan Rivera"
+                >
+
+                <h2>Jordan Rivera</h2>
+                <h3>Flight Engineer</h3>
+
+                <p>
+                    Jordan helps operate and maintain the spacecraft.
+                    Jordan checks important systems and helps keep
+                    the mission running safely.
+                </p>
+            </article>
+
+        </section>
+
+        <!-- CREW TRAINING -->
+        <section class="training-section">
+            <h2>Preparing for Europa</h2>
 
             <p>
-                <strong>Specialty:</strong> Spacecraft operations
-                and mission leadership.
+                Before traveling to Europa, the crew would need to prepare
+                for the challenges of deep-space exploration.
             </p>
 
-        </div>
+            <ul>
+                <li>Practice working together as a team.</li>
+                <li>Learn how to operate spacecraft systems.</li>
+                <li>Train for emergencies during the mission.</li>
+                <li>Study Europa and the Jupiter system.</li>
+                <li>Prepare for living and working in space.</li>
+            </ul>
+        </section>
 
+    </main>
 
-        <div class="crew-card">
-
-          <img
-    src="images/crew-alex-morgan.png"
-    alt="Alex Morgan, ASTRA NOVA mission commander"
-    class="crew-image"
->
-
-            <h2>Dr. Maya Chen</h2>
-
-            <p class="crew-role">Astrobiologist</p>
-
-            <p>
-                Maya studies the possibility of life beyond
-                Earth. She analyzes chemical compounds,
-                investigates environmental conditions,
-                and evaluates whether Europa could contain
-                the ingredients necessary for life.
-            </p>
-
-            <p>
-                <strong>Specialty:</strong> Astrobiology
-                and planetary science.
-            </p>
-
-        </div>
-
-
-        <div class="crew-card">
-<img
-    src="images/crew-maya-chen.png"
-    alt="Maya Chen, ASTRA NOVA astrobiologist"
-    class="crew-image"
->
-
-            <h2>Dr. Ethan Brooks</h2>
-
-            <p class="crew-role">Geologist and Research Scientist</p>
-
-            <p>
-                Ethan examines Europa's icy surface,
-                including its cracks, ridges, and unusual
-                geological formations. He studies how
-                the moon's surface may interact with
-                the ocean beneath its ice.
-            </p>
-
-            <p>
-                <strong>Specialty:</strong> Planetary geology
-                and surface research.
-            </p>
-
-        </div>
-
-
-        <div class="crew-card">
-
-          <img
-    src="images/crew-ethan-brooks.png"
-    alt="Ethan Brooks, ASTRA NOVA geologist"
-    class="crew-image"
->
-
-            <h2>Jordan Rivera</h2>
-
-            <p class="crew-role">Flight Engineer</p>
-
-            <p>
-                Jordan manages spacecraft systems,
-                navigation equipment, robotics,
-                and technical maintenance. The engineer
-                helps ensure that essential systems
-                continue operating throughout the expedition.
-            </p>
-
-            <p>
-                <strong>Specialty:</strong> Aerospace
-                engineering and robotics.
-            </p>
-
-        </div>
-
-
-        <div class="crew card">
-
-            <img
-    src="images/crew-jordan-rivera.png"
-    alt="Jordan Rivera, ASTRA NOVA flight engineer"
-    class="crew-image"
->
->
-<!-- CREW MEMBERS -->
-
-<section class="crew-grid">
-
-    <!-- ALEX MORGAN -->
-    <div class="crew-card">
-
-        <img
-            src="images/crew-alex-morgan.png"
-            alt="Alex Morgan, ASTRA NOVA mission commander"
-            class="crew-image"
-        >
-
-        <h2>Commander Alex Morgan</h2>
-
-        <p class="crew-role">Mission Commander</p>
-
+    <!-- FOOTER -->
+    <footer class="crew-footer">
         <p>
-            Alex leads the ASTRA NOVA expedition and
-            coordinates the crew's daily activities.
-            The commander oversees mission operations,
-            makes important decisions, and ensures
-            that safety procedures are followed.
+            ASTRA NOVA is a fictional space exploration program created
+            for an educational website design project.
         </p>
 
         <p>
-            <strong>Specialty:</strong> Spacecraft operations
-            and mission leadership.
+            <a href="index.html">Return to Home</a>
         </p>
-
-    </div>
-
-
-    <!-- MAYA CHEN -->
-    <div class="crew-card">
-
-        <img
-            src="images/crew-maya-chen.png"
-            alt="Maya Chen, ASTRA NOVA astrobiologist"
-            class="crew-image"
-        >
-
-        <h2>Dr. Maya Chen</h2>
-
-        <p class="crew-role">Astrobiologist</p>
-
-        <p>
-            Maya studies the possibility of life beyond
-            Earth. She analyzes chemical compounds,
-            investigates environmental conditions,
-            and evaluates whether Europa could contain
-            the ingredients necessary for life.
-        </p>
-
-        <p>
-            <strong>Specialty:</strong> Astrobiology
-            and planetary science.
-        </p>
-
-    </div>
-
-
-    <!-- ETHAN BROOKS -->
-    <div class="crew-card">
-
-        <img
-            src="images/crew-ethan-brooks.png"
-            alt="Ethan Brooks, ASTRA NOVA geologist"
-            class="crew-image"
-        >
-
-        <h2>Dr. Ethan Brooks</h2>
-
-        <p class="crew-role">Geologist and Research Scientist</p>
-
-        <p>
-            Ethan examines Europa's icy surface,
-            including its cracks, ridges, and unusual
-            geological formations. He studies how
-            the moon's surface may interact with
-            the ocean beneath its ice.
-        </p>
-
-        <p>
-            <strong>Specialty:</strong> Planetary geology
-            and surface research.
-        </p>
-
-    </div>
-
-
-    <!-- JORDAN RIVERA -->
-    <div class="crew-card">
-
-        <img
-            src="images/crew-jordan-rivera.png"
-            alt="Jordan Rivera, ASTRA NOVA flight engineer"
-            class="crew-image"
-        >
-
-        <h2>Jordan Rivera</h2>
-
-        <p class="crew-role">Flight Engineer</p>
-
-        <p>
-            Jordan manages spacecraft systems,
-            navigation equipment, robotics,
-            and technical maintenance. The engineer
-            helps ensure that essential systems
-            continue operating throughout the expedition.
-        </p>
-
-        <p>
-            <strong>Specialty:</strong> Aerospace
-            engineering and robotics.
-        </p>
-
-    </div>
-
-</section>
-
-
-
-    <!-- CREW TRAINING -->
-
-    <section class="content">
-
-        <h2>Preparing for the Unknown</h2>
-
-        <p>
-            Before beginning the fictional ASTRA NOVA expedition,
-            the crew completes extensive training to prepare
-            for the physical, scientific, and technical challenges
-            of deep-space exploration.
-        </p>
-
-        <div class="phase-container">
-
-            <div class="phase">
-                <h3>Spaceflight Training</h3>
-
-                <p>
-                    Practice spacecraft operations,
-                    emergency procedures, navigation,
-                    and communication systems.
-                </p>
-            </div>
-
-            <div class="phase">
-                <h3>Scientific Training</h3>
-
-                <p>
-                    Learn to operate research instruments,
-                    examine geological samples, and
-                    interpret scientific measurements.
-                </p>
-            </div>
-
-            <div class="phase">
-                <h3>Emergency Preparation</h3>
-
-                <p>
-                    Practice responding to equipment
-                    failures, medical emergencies,
-                    and unexpected spacecraft problems.
-                </p>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- SPACECRAFT TECHNOLOGY -->
-
-    <section class="content">
-
-        <h2>Advanced Spacecraft Technology</h2>
-
-        <p>
-            Reaching Europa would require advanced technology
-            capable of supporting long-duration spaceflight.
-            ASTRA NOVA combines proposed engineering concepts
-            with technologies inspired by real space research.
-        </p>
-
-        <div class="technology">
-
-            <div class="tech-card">
-
-                <h3>AI Navigation</h3>
-
-                <p>
-                    Intelligent navigation systems assist
-                    with spacecraft monitoring, route
-                    calculations, and detecting possible
-                    equipment problems.
-                </p>
-
-            </div>
-
-
-            <div class="tech-card">
-
-                <h3>Habitat Module</h3>
-
-                <p>
-                    A proposed living environment provides
-                    sleeping areas, research equipment,
-                    temperature control, oxygen, and
-                    water-recycling systems.
-                </p>
-
-            </div>
-
-
-            <div class="tech-card">
-
-                <h3>Radiation Shielding</h3>
-
-                <p>
-                    Specialized shielding and protected
-                    habitat areas help reduce exposure
-                    to Jupiter's intense radiation.
-                </p>
-
-            </div>
-
-
-            <div class="tech-card">
-
-                <h3>Robotic Exploration</h3>
-
-                <p>
-                    Autonomous robotic equipment helps
-                    examine Europa's surface, collect
-                    measurements, and investigate areas
-                    too difficult for astronauts to reach.
-                </p>
-
-            </div>
-
-
-            <div class="tech-card">
-
-                <h3>Scientific Instruments</h3>
-
-                <p>
-                    Radar systems, cameras, spectrometers,
-                    and thermal sensors help researchers
-                    investigate Europa's surface and
-                    the structure of its icy shell.
-                </p>
-
-            </div>
-
-
-            <div class="tech-card">
-
-                <h3>Communication Systems</h3>
-
-                <p>
-                    Long-distance communication equipment
-                    allows the expedition to transmit
-                    scientific findings and receive
-                    instructions from Earth.
-                </p>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- SPACECRAFT IMAGE -->
-
-    <section class="content">
-
-        <h2>The Future of Deep-Space Exploration</h2>
-
-        <img
-            src="https://images-assets.nasa.gov/image/PIA21404/PIA21404~orig.jpg"
-            alt="Space exploration spacecraft concept"
-            class="mission-image"
-        >
-
-        <p>
-            The ASTRA NOVA spacecraft is a fictional
-            engineering concept designed around the
-            challenges of traveling to Jupiter.
-            Its proposed systems would support the crew,
-            protect essential equipment, and assist
-            with scientific research.
-        </p>
-
-        <p>
-            Real missions such as NASA's Europa Clipper
-            demonstrate how advanced spacecraft can
-            investigate distant worlds using scientific
-            instruments and robotic technology.
-        </p>
-
-        <p>
-            <a href="https://science.nasa.gov/mission/europa-clipper/"
-               style="color: #ffd700;">
-                Learn about NASA's real Europa Clipper mission.
-            </a>
-        </p>
-
-    </section>
-
-
-    <!-- DISCLAIMER -->
-
-    <section class="content">
-
-        <p>
-            <strong>
-                Note: All ASTRA NOVA crew members are fictional.
-                Their names, assignments, and expedition are
-                created for this educational website design project.
-                The technologies described combine real scientific
-                concepts with proposed fictional mission systems.
-            </strong>
-        </p>
-
-    </section>
+    </footer>
 
     <script src="script.js"></script>
 
 </body>
-
 </html>
