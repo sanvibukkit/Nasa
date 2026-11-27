@@ -424,3 +424,64 @@ footer a {
         padding: 35px 20px;
     }
 }
+
+/* Additional crew page styling */
+
+.crew-image {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #ffd700;
+    margin: 0 auto 20px;
+    display: block;
+}
+
+.crew-card h2 {
+    color: #ffd700;
+    font-size: 1.35rem;
+    margin-bottom: 10px;
+}
+
+.crew-role {
+    color: #ffd700;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.crew-card p {
+    line-height: 1.7;
+}
+
+.tech-card h3 {
+    color: #ffd700;
+    margin-bottom: 12px;
+}
+
+.tech-card p {
+    line-height: 1.7;
+}
+
+.crew-card,
+.tech-card,
+.phase {
+    transition: transform .3s, border-color .3s;
+}
+
+.crew-card:hover,
+.tech-card:hover {
+    transform: translateY(-5px);
+}
+
+@media (max-width: 768px) {
+
+    .crew-image {
+        width: 125px;
+        height: 125px;
+    }
+
+    .crew-grid {
+        padding: 35px 20px;
+    }
+
+}
