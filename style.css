@@ -191,6 +191,188 @@ nav a:hover {
         margin: 10px 0;
     }
 
+/* ==========================================
+   ASTRA NOVA - ADDITIONAL WEBSITE STYLING
+   Original navy and gold theme preserved
+   ========================================== */
+
+/* Section headings */
+
+.europa-intro h2,
+.europa-facts h2,
+.image-gallery h2,
+.mission-importance h2,
+.more-pages h2 {
+    color: #ffd700;
+    font-size: 2rem;
+    margin-bottom: 25px;
+}
+
+/* Europa introduction */
+
+.europa-intro {
+    padding: 60px 8%;
+    text-align: center;
+    background: #080e23;
+}
+
+.europa-intro p,
+.mission-importance p {
+    max-width: 850px;
+    margin: 18px auto;
+    line-height: 1.8;
+}
+
+.featured-image {
+    width: 80%;
+    max-width: 750px;
+    height: auto;
+    display: block;
+    margin: 25px auto;
+    border-radius: 12px;
+    border: 2px solid #ffd700;
+}
+
+/* Europa statistics */
+
+.europa-facts {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.europa-facts .card h3 {
+    color: #ffd700;
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+/* Image gallery */
+
+.image-gallery {
+    padding: 60px 5%;
+    text-align: center;
+    background: #080e23;
+}
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.gallery-item {
+    background: #111a38;
+    border-radius: 12px;
+    overflow: hidden;
+    padding-bottom: 20px;
+    transition: transform .3s;
+}
+
+.gallery-item:hover {
+    transform: translateY(-6px);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.gallery-item h3 {
+    color: #ffd700;
+    margin: 18px 10px 8px;
+}
+
+.gallery-item p {
+    padding: 0 15px;
+    line-height: 1.7;
+}
+
+/* Mission importance */
+
+.mission-importance {
+    padding: 60px 8%;
+    text-align: center;
+    background: #111a38;
+}
+
+/* Additional page links */
+
+.more-pages {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.more-pages .card {
+    transition: transform .3s;
+}
+
+.more-pages .card:hover {
+    transform: translateY(-6px);
+}
+
+/* Improve timeline descriptions */
+
+.timeline-item strong {
+    display: block;
+    color: #ffd700;
+    margin-bottom: 8px;
+}
+
+.timeline-item p {
+    line-height: 1.7;
+}
+
+/* Footer */
+
+footer {
+    background: #0d122a;
+    text-align: center;
+    padding: 30px 20px;
+    border-top: 1px solid #1a3d7c;
+}
+
+footer p {
+    margin-bottom: 10px;
+}
+
+footer a {
+    color: #ffd700;
+    text-decoration: underline;
+}
+
+/* Mobile compatibility */
+
+@media (max-width: 768px) {
+
+    .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    .featured-image {
+        width: 100%;
+    }
+
+    .europa-intro,
+    .europa-facts,
+    .image-gallery,
+    .mission-importance,
+    .more-pages {
+        padding: 40px 5%;
+    }
+
+    .europa-intro h2,
+    .europa-facts h2,
+    .image-gallery h2,
+    .mission-importance h2,
+    .more-pages h2 {
+        font-size: 1.6rem;
+    }
+
+}
+
     .hero h1 {
         font-size: 2.5rem;
     }
