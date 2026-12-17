@@ -497,4 +497,24 @@ footer a {
     margin: 25px auto;
     border-radius: 12px;
     border: 2px solid #1a3d7c;
-}
+}.reference-document {
+        margin-bottom: 25px;
+    }
+
+    .copyright-button {
+        margin-bottom: 25px;
+    }
+
+    .work-log-buttons {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+        align-items: center;
+    }
+
+    .work-log-buttons .btn {
+        display: inline-block;
+        width: auto;
+        margin: 0;
+    }
+
