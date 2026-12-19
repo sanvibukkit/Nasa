@@ -555,4 +555,24 @@ footer a {
         width: auto;
         margin: 0;
     }
+/* Fix Explore Our Mission Goals button */
+section > .btn {
+    position: static !important;
+    display: inline-block;
+    margin-top: 25px !important;
+    margin-bottom: 30px !important;
+    clear: both;
+}
+
+/* Give paragraphs proper spacing */
+section > p {
+    margin-bottom: 20px;
+    line-height: 1.7;
+}
+
+/* Keep buttons inside cards from overlapping */
+.more-pages .card .btn {
+    position: static !important;
+    margin-top: auto !important;
+}
 
