@@ -566,7 +566,7 @@ section > .btn {
 
 /* Give paragraphs proper spacing */
 section > p {
-    margin-bottom: 20px;
+    margin-bottom: 10px;
     line-height: 1.7;
 }
 
