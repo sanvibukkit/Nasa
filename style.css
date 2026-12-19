@@ -10,6 +10,44 @@ body {
     color: white;
     line-height: 1.6;
 }
+.more-pages .cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+}
+
+.more-pages .card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+    min-height: 280px;
+    padding: 35px 25px;
+    box-sizing: border-box;
+}
+
+.more-pages .card h3 {
+    margin: 0 0 15px;
+}
+
+.more-pages .card p {
+    margin: 0 0 25px;
+    line-height: 1.6;
+    flex-grow: 1;
+}
+
+.more-pages .card .btn {
+    position: static;
+    display: inline-block;
+    margin-top: auto;
+    flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+    .more-pages .cards {
+        grid-template-columns: 1fr;
+    }
+}
 
 header {
     display: flex;
